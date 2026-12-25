@@ -1,0 +1,27 @@
+/* Nur die genutzten Emojis. Grafiken: Twemoji 14.0.2, CC BY 4.0 */
+.em {
+	height: 1.5em;
+	width: 1.5em;
+	display: inline-block;
+	vertical-align: middle;
+	background: center / contain no-repeat;
+}
+.em-arrow_backward { background-image: url('../img/emoji/25c0.svg'); }
+.em-arrow_forward { background-image: url('../img/emoji/25b6.svg'); }
+.em-desktop_computer { background-image: url('../img/emoji/1f5a5.svg'); }
+.em-hear_no_evil { background-image: url('../img/emoji/1f649.svg'); }
+.em-heart { background-image: url('../img/emoji/2764.svg'); }
+.em-hearts { background-image: url('../img/emoji/2665.svg'); }
+.em-hugging_face { background-image: url('../img/emoji/1f917.svg'); }
+.em-keyboard { background-image: url('../img/emoji/2328.svg'); }
+.em-knife_fork_plate { background-image: url('../img/emoji/1f37d.svg'); }
+.em-loop { background-image: url('../img/emoji/27bf.svg'); }
+.em-muscle { background-image: url('../img/emoji/1f4aa.svg'); }
+.em-pizza { background-image: url('../img/emoji/1f355.svg'); }
+.em-point_left { background-image: url('../img/emoji/1f448.svg'); }
+.em-point_right { background-image: url('../img/emoji/1f449.svg'); }
+.em-slot_machine { background-image: url('../img/emoji/1f3b0.svg'); }
+.em-smile_cat { background-image: url('../img/emoji/1f638.svg'); }
+.em-smiley { background-image: url('../img/emoji/1f603.svg'); }
+.em-three_button_mouse { background-image: url('../img/emoji/1f5b1.svg'); }
+.em-two_women_holding_hands { background-image: url('../img/emoji/1f46d.svg'); }

@@ -87,7 +87,8 @@ Pull Requests aus Branches dieses Repositories werden unter `…/pr-preview/pr-<
 - [jQuery](https://jquery.com/), MIT license
 - [impress.js](https://github.com/bartaz/impress.js), MIT License
 - [Vite](https://vite.dev/), MIT License
-- [EMOJI CSS](https://afeld.github.io/emoji-css/), MIT License
+- [Twemoji](https://github.com/twitter/twemoji), Grafiken unter CC BY 4.0
+- [Neucha](https://fonts.google.com/specimen/Neucha) und [Patrick Hand SC](https://fonts.google.com/specimen/Patrick+Hand+SC), SIL Open Font License
 
 # Pull-Requests sind willkommen
 
