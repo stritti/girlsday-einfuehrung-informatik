@@ -17,7 +17,7 @@
 
 
 	<title>Girls' Day - Teil 1: Eine Einführung in die Informatik</title>
-  <script type="module" crossorigin src="./assets/main-BIcR1v_1.js"></script>
+  <script type="module" crossorigin src="./assets/main-BZIXSTeE.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/main-D6Q_sLhq.css">
 </head>
 
@@ -305,19 +305,10 @@
 	<section id="Programmiersprachen" class="step" data-rel-x="0" data-rel-y="0" data-scale="0.2">
 		<h1>Programmiersprachen</h1>
 		<p class="img-title">
-			<q>Eine Programmiersprache ist eine formale Sprache zur Formulierung von Datenstrukturen und
-				Algorithmen, d.
-				h. von
-				Rechenvorschriften,
-				die von einem Computer ausgeführt werden können. Sie setzen sich aus
-				<span style="color: rgb(243, 151, 243);font-weight:900;">Anweisungen</span> nach einem
-				vorgegebenen
-				Muster zusammen, der
-				sogenannten
-				<span style="color: rgb(243, 151, 243);font-weight:900;">Syntax</span>.</q>
-			&mdash;
-			<a href="https://de.wikipedia.org/wiki/Programmiersprache">Wikipedia</a>
-			&nbsp;
+			Mit einer <span style="color: rgb(243, 151, 243);font-weight:900;">Programmiersprache</span> sagst du dem Computer,
+			was er tun soll. Du gibst ihm
+			<span style="color: rgb(243, 151, 243);font-weight:900;">Anweisungen</span> und hältst dabei feste Regeln ein,
+			die <span style="color: rgb(243, 151, 243);font-weight:900;">Syntax</span>.
 		</p>
 
 		<aside class="notes">
@@ -605,14 +596,16 @@
 	<section id="Blocks-If-Bedingung" class="step" data-rel-y="1500">
 		<h1>Die If-Bedingung</h1>
 
-		Wenn &hellip;, dann &hellip;.
-		<br/> Sonst &hellip;.
+		Wenn Taste A gedrückt ist, dann lache.
+		<br/> Sonst schau traurig.<br/>
 		<code id="code-statement-if" class="js-blocks" data-snippet="true">
-			if (true) {
-
+			basic.forever(function () {
+			if (input.buttonIsPressed(Button.A)) {
+			basic.showIcon(IconNames.Happy)
 			} else {
-
+			basic.showIcon(IconNames.Sad)
 			}
+			})
 		</code>
 
 		<aside class="notes">
@@ -737,6 +730,8 @@
 			<li>Beschleunigungssensor (Accelerometer)</li>
 			<li>Temperatursensor</li>
 			<li>Kompass</li>
+			<li>Mikrofon und Lautsprecher</li>
+			<li>Touch-Logo</li>
 		</ul>
 		<q>Findest du diese Bauteile auf deinem micro:bit?</q>
 
