@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/stritti/girlsday-einfuehrung-informatik.svg?branch=master)](https://travis-ci.org/stritti/girlsday-einfuehrung-informatik)
+[![CI](https://github.com/stritti/girlsday-einfuehrung-informatik/actions/workflows/ci.yml/badge.svg)](https://github.com/stritti/girlsday-einfuehrung-informatik/actions/workflows/ci.yml)
 [![GitHub license](https://img.shields.io/github/license/stritti/girlsday-einfuehrung-informatik.svg)](https://github.com/stritti/girlsday-einfuehrung-informatik/blob/master/LICENSE)
 [![JavaScript Style Guide](https://img.shields.io/badge/code_style-standard-brightgreen.svg)](https://standardjs.com)
 
@@ -56,25 +56,18 @@ Um die Präsentation selbst anzupassen und weiter zu entwickeln, sind folgende V
 
 ## Voraussetzungen
 
-Installation von `node.js` und `npm`:
+[node.js](https://nodejs.org/de/) (Version siehe `.nvmrc`), danach im Hauptverzeichnis:
 
-- Installiere [node.js](https://nodejs.org/de/)
-- Installiere [npm](https://www.npmjs.com/get-npm)
+- `npm ci`
 
-Danach im Hauptverzeichnis des Projekts folgenden Befehl in der Kommandozeile aufrufen:
+## Befehle
 
-- `npm install -g grunt-cli`
-- `npm install`
+- `npm start`: Entwicklungsserver mit Live-Aktualisierung unter http://localhost:3000
+- `npm test`: Code-Stil prüfen
+- `npm run build`: Präsentation nach `dist/` bauen
+- `npm run preview`: gebaute Präsentation lokal ansehen
 
-Dadurch werden die notwendigen JavaScript-Bibliotheken heruntergeladen, die in der Datei `package.json` festgelegt sind.
-
-## Entwickeln mit Vorschau
-
-Sind die unter "Voraussetzungen" aufgeführten Befehle einmal ausgeführt, kann nun die Entwicklung mit Live-Aktualisierung im Browser gestartet werden:
-
-- `grunt`
-
-Wird kein Parameter angegeben, wird automatisch ein `watch` und ein `LiveReload` aktiv. Das heißt unter der Web-Adresse (http://localhost:3000) ist immer die aktuelle Vorschau zu sehen. Diese aktualisiert sich bei jeder Änderung automatisch.
+Die gebaute Präsentation muss über einen Webserver geöffnet werden, nicht direkt als Datei.
 
 ## Besondere Features/Erweiterungen
 
@@ -89,7 +82,7 @@ Wird kein Parameter angegeben, wird automatisch ein `watch` und ein `LiveReload`
 
 - [jQuery](https://jquery.com/), MIT license
 - [impress.js](https://github.com/bartaz/impress.js), MIT License
-- [lazyload](https://github.com/tuupola/jquery_lazyload), MIT License
+- [Vite](https://vite.dev/), MIT License
 - [EMOJI CSS](https://afeld.github.io/emoji-css/), MIT License
 
 # Pull-Requests sind willkommen

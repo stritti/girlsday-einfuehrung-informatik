@@ -1,6 +1,6 @@
 {
   "name": "girlsday-einfuehrung-informatik",
-  "version": "1.1.2024",
+  "version": "1.2.0",
   "description": "Girls' Day - Eine Einführung in die Informatik",
   "license": "MIT",
   "author": {
@@ -13,31 +13,26 @@
   },
   "homepage": "https://stritti.github.io/girlsday-einfuehrung-informatik",
   "dependencies": {
-    "impress.js": "^1.1.0",
-    "jquery": "^3.7.1",
-    "lazyload": "^2.0.0-rc.2"
+    "jquery": "^3.7.1"
   },
   "devDependencies": {
-    "browser-sync": "^3.0.2",
-    "grunt": "^1.6.1",
-    "grunt-browser-sync": "^2.2.0",
-    "grunt-contrib-clean": "^2.0.1",
-    "grunt-contrib-copy": "^1.0.0",
-    "grunt-contrib-jshint": "^3.2.0",
-    "grunt-contrib-nodeunit": "^5.0.0",
-    "grunt-contrib-uglify": "^5.2.2",
-    "grunt-contrib-watch": "^1.1.0",
-    "standard": "^17.1.0"
+    "standard": "^17.1.0",
+    "vite": "^8.4.6"
   },
   "scripts": {
-    "start": "grunt",
-    "build": "grunt build",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
     "test": "standard"
   },
   "standard": {
     "ignore": [
-      "**/output/",
+      "dist/",
       "**/impress.js"
     ]
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
   }
 }
