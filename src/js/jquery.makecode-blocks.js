@@ -49,6 +49,11 @@ export default function ($) {
             img.src = msg.uri
             img.width = msg.width
             img.height = msg.height
+            // Seitenverhältnis behalten (die allgemeine img-Regel würde verzerren),
+            // für den Beamer vergrößern, aber nicht über die Folie hinaus
+            const scale = Math.min(1.4, 900 / msg.width, 500 / msg.height)
+            img.style.width = `${msg.width * scale}px`
+            img.style.height = 'auto'
             const code = document.getElementById(id)
             code.parentElement.insertBefore(img, code)
             code.parentElement.removeChild(code)
