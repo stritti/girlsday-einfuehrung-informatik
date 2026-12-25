@@ -7,19 +7,11 @@
 ;(function (document) {
   'use strict'
 
-  // load next page if attribute is set
-  document.addEventListener('impress:stepenter', function (event) {
-    const nextImpress = event.srcElement.dataset.nextImpress
-    console.log(event)
-    if (nextImpress !== undefined) {
-      console.log('Load next impress file: ' + nextImpress)
-      document.addEventListener(
-        'impress:stepleave',
-        function () {
-          window.location = nextImpress
-        },
-        false
-      )
+  // load next page when moving forward from a step with the attribute
+  document.addEventListener('impress:stepleave', function (event) {
+    const nextImpress = event.target.dataset.nextImpress
+    if (nextImpress !== undefined && event.detail.next === event.target.nextElementSibling) {
+      window.location = nextImpress
     }
   })
 })(document)
