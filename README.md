@@ -10,11 +10,11 @@
 
 ## [▶ Präsentation starten](https://stritti.github.io/girlsday-einfuehrung-informatik)
 
-> Diese Präsentation ist komplett in Deutsch gehalten. Sie ist auf Teeanager (Mädchen) ab dem 10. Lebensjahr ausgerichtet und soll ihnen den Spaß an der Informatik zeigen. Um die Hürden möglichst niedrig zu halten, ist der Inhalt auf Deutsch.
+> Diese Präsentation ist komplett in Deutsch gehalten. Sie ist auf Teenager (Mädchen) ab dem 10. Lebensjahr ausgerichtet und soll ihnen den Spaß an der Informatik zeigen. Um die Hürden möglichst niedrig zu halten, ist der Inhalt auf Deutsch.
 
 **English:** Presentation in HTML: **"An introduction to computer science"**.
 
-> This presentation is completely in German. It is aimed teenagers from the age of 10 and should show them the fun of computer science. To keep the hurdles as low as possible, the content is in German.
+> This presentation is completely in German. It is aimed at teenagers from the age of 10 and should show them the fun of computer science. To keep the hurdles as low as possible, the content is in German.
 
 # Workshop
 
@@ -56,17 +56,17 @@ Um die Präsentation selbst anzupassen und weiter zu entwickeln, sind folgende V
 
 ## Voraussetzungen
 
-Installaton von `node.js` und `npm`:
+Installation von `node.js` und `npm`:
 
 - Installiere [node.js](https://nodejs.org/de/)
 - Installiere [npm](https://www.npmjs.com/get-npm)
 
-Danach im Hauptverzeichnis des Projekte folgenden Befehl in der Kommandozeile aufrufen:
+Danach im Hauptverzeichnis des Projekts folgenden Befehl in der Kommandozeile aufrufen:
 
 - `npm install -g grunt-cli`
 - `npm install`
 
-Dadurch werden die notwendigen JavaScript-Bibliotheken heruntergeladen, die in der Datei `packages.json` festgelegt sind.
+Dadurch werden die notwendigen JavaScript-Bibliotheken heruntergeladen, die in der Datei `package.json` festgelegt sind.
 
 ## Entwickeln mit Vorschau
 
