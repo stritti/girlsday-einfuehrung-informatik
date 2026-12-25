@@ -282,10 +282,10 @@
 	<section id="Projekt_Emotion_Badge_Userstory" class="step" data-rel-x="140" data-rel-y="-150" data-rotate-z="0"
 			 data-scale="0.1">
 
-		<h1>Userstory</h1>
+		<h1>Dein Ziel</h1>
 
 		<p>
-			<q>Ich möchte mit einem Emoji Gefühle darstellen und den Anfangsbuchstaben meines Namens anzeigen.</q>
+			<q>Dein micro:bit zeigt Gefühle als Emoji und den ersten Buchstaben deines Namens.</q>
 
 		</p>
 
@@ -293,11 +293,11 @@
 
 		<div>
 
-			Verifiziere, dass &hellip;
+			Teste, ob &hellip;
 			<ul>
-				<li>… du einen (z.B. glücklichen) Emoji anzeigen kannst, wenn du Taste A drückst</li>
-				<li>… du einen (z.B. traurigen) Emoji anzeigen kannst, wenn du Taste B drückst</li>
-				<li>… du den ersten Buchstaben deines Namens anzeigen kannst, wenn du Taste A und B gleichzeitig drückst</li>
+				<li>… bei Taste A ein fröhlicher Emoji erscheint</li>
+				<li>… bei Taste B ein trauriger Emoji erscheint</li>
+				<li>… bei A und B gleichzeitig der erste Buchstabe deines Namens erscheint</li>
 			</ul>
 
 		</div>
@@ -522,17 +522,17 @@
 
 			input.onGesture(Gesture.Shake, function() {
 
-			let tool = Math.randomRange(0, 2)
+			let figur = Math.randomRange(0, 2)
 
-			if (tool == 0) {
+			if (figur == 0) {
 
 			basic.showIcon(IconNames.SmallSquare)
 
-			} else if (tool == 1) {
+			} else if (figur == 1) {
 
 			basic.showIcon(IconNames.Square)
 
-			} else if (tool == 2) {
+			} else if (figur == 2) {
 
 			basic.showIcon(IconNames.Scissors)
 
@@ -612,16 +612,16 @@
 	</section>
 
 	<section id="Projekt_Countdown_Userstory" class="step" data-rel-x="140" data-rel-y="-150" data-rotate-z="0" data-scale="0.3">
-		<h1>Userstory</h1>
+		<h1>Dein Ziel</h1>
 		<p>
-			<q>Ich möchte, wenn ich die Taste A des Microbits drücke, einen Countdown und einen Ton abspielen.</q>
+			<q>Wenn du Taste A drückst, zählt dein micro:bit rückwärts und spielt Töne.</q>
 		</p>
 		<hr/>
 		<div>
-			Verifiziere, dass &hellip;
+			Teste, ob &hellip;
 			<ul>
-				<li>… der Countdown abläuft, wenn die Taste A des Microbits gedrückt wird.</li>
-				<li>… ein Ton abgespielt wird, solange der Countdown läuft.</li>
+				<li>… der Countdown startet, wenn du Taste A drückst.</li>
+				<li>… du Töne hörst, solange der Countdown läuft.</li>
 			</ul>
 		</div>
 
