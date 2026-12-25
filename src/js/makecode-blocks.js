@@ -19,7 +19,7 @@ export default function renderBlocks () {
           options: { snippetMode: code.dataset.snippet !== 'false' }
         }, ORIGIN)
       }
-    } else if (msg.type === 'renderblocks') {
+    } else if (msg.type === 'renderblocks' && msg.uri?.startsWith('data:image/')) {
       const img = document.createElement('img')
       img.src = msg.uri
       img.alt = 'MakeCode-Blöcke'
