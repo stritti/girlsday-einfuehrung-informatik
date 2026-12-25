@@ -13,6 +13,7 @@
   },
   "homepage": "https://stritti.github.io/girlsday-einfuehrung-informatik",
   "dependencies": {
+    "impress.js": "^1.1.0",
     "jquery": "^3.7.1"
   },
   "devDependencies": {
@@ -27,8 +28,7 @@
   },
   "standard": {
     "ignore": [
-      "dist/",
-      "**/impress.js"
+      "dist/"
     ]
   },
   "type": "module",
