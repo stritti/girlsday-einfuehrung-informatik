@@ -69,6 +69,10 @@ Um die Präsentation selbst anzupassen und weiter zu entwickeln, sind folgende V
 
 Die gebaute Präsentation muss über einen Webserver geöffnet werden, nicht direkt als Datei.
 
+## PR-Vorschau
+
+Pull Requests aus Branches dieses Repositories werden unter `…/pr-preview/pr-<Nummer>/` veröffentlicht und beim Schließen wieder entfernt. Der Link steht als Kommentar im PR. PRs aus Forks und von Dependabot erhalten keine Vorschau.
+
 ## Besondere Features/Erweiterungen
 
 - eigenes jQuery-Plugin zum automatischen Rendern der Quellcode-Blocks als SVGs (`js/jquery.makecode-blocks.js`)
