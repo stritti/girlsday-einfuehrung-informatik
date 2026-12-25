@@ -15,8 +15,7 @@
   "dependencies": {
     "@fontsource/neucha": "^6.0.0",
     "@fontsource/patrick-hand-sc": "^6.0.0",
-    "impress.js": "^1.1.0",
-    "jquery": "^4.1.0"
+    "impress.js": "^1.1.0"
   },
   "devDependencies": {
     "standard": "^17.1.2",
