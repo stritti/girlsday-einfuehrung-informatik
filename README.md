@@ -75,7 +75,7 @@ Pull Requests aus Branches dieses Repositories werden unter `…/pr-preview/pr-<
 
 ## Besondere Features/Erweiterungen
 
-- eigenes jQuery-Plugin zum automatischen Rendern der Quellcode-Blocks als SVGs (`js/jquery.makecode-blocks.js`)
+- eigenes Modul zum automatischen Rendern der Quellcode-Blocks als SVGs (`js/makecode-blocks.js`)
 - CSS-Style Klassen
   _ `responsive` für Bilder: diese werden dann in maximaler Größe in dem Step angezeigt.
   _ `vignette` für Bilder: erzeugt abgedunkelten Rand (Vignette) um ein Bild.
@@ -84,7 +84,6 @@ Pull Requests aus Branches dieses Repositories werden unter `…/pr-preview/pr-<
 
 ## Verwendete Bibliotheken
 
-- [jQuery](https://jquery.com/), MIT license
 - [impress.js](https://github.com/bartaz/impress.js), MIT License
 - [Vite](https://vite.dev/), MIT License
 - [Twemoji](https://github.com/twitter/twemoji), Grafiken unter CC BY 4.0
