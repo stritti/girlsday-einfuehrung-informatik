@@ -36,6 +36,6 @@ export default function renderBlocks () {
 
   renderer.id = 'makecoderenderer'
   Object.assign(renderer.style, { position: 'absolute', left: 0, bottom: 0, width: '1px', height: '1px' })
-  renderer.src = `${ORIGIN}/--docs?render=1`
+  renderer.src = `${ORIGIN}/--docs?render=1&lang=de`
   document.body.appendChild(renderer)
 }
