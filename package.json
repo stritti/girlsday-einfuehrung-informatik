@@ -14,10 +14,10 @@
   "homepage": "https://stritti.github.io/girlsday-einfuehrung-informatik",
   "dependencies": {
     "impress.js": "^1.1.0",
-    "jquery": "^3.7.1"
+    "jquery": "^4.1.0"
   },
   "devDependencies": {
-    "standard": "^17.1.0",
+    "standard": "^17.1.2",
     "vite": "^8.4.6"
   },
   "scripts": {
