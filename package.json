@@ -14,7 +14,7 @@
   "homepage": "https://stritti.github.io/girlsday-einfuehrung-informatik",
   "dependencies": {
     "@fontsource/neucha": "^6.0.0",
-    "@fontsource/patrick-hand-sc": "^6.0.0",
+    "@fontsource/patrick-hand-sc": "^6.0.1",
     "impress.js": "^1.1.0"
   },
   "devDependencies": {
